@@ -1,0 +1,184 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f3">
+  <meta name="description" content="A little birthday surprise made with love for Akka.">
+  <title>Happy Birthday, Akka!</title>
+  <link rel="stylesheet" href="birthday.css?v=14">
+  <script src="birthday.js?v=15" defer></script>
+</head>
+<body>
+  <div id="countdown-overlay" class="countdown-overlay" role="status" aria-live="assertive">
+    <p class="countdown-label">A little surprise is coming</p>
+    <div id="countdown-number" class="countdown-number">3</div>
+  </div>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+  <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+  <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+  <div class="sparkle sparkle-three" aria-hidden="true">✦</div>
+  <div id="confetti" class="confetti-layer" aria-hidden="true"></div>
+
+  <main class="birthday-page">
+    <header class="topbar">
+      <a class="brand" href="birthday.html" aria-label="Birthday surprise home">
+        <span class="brand-icon" aria-hidden="true">✿</span>
+        <span>A LITTLE GIFT</span>
+      </a>
+      <span class="made-with-love"><span aria-hidden="true">♥</span>ᴀᴋᴋᴀ ᴛʜᴀʙᴍɪ</span>
+    </header>
+
+    <section class="birthday-content" aria-labelledby="birthday-title">
+      <p class="eyebrow"><span aria-hidden="true">✦</span> TODAY IS ALL ABOUT YOU <span aria-hidden="true">✦</span></p>
+      <h1 id="birthday-title">Happy Birthday,<br><span>Akka!</span></h1>
+      <p class="intro">Started as strangers, became something special. Forever grateful for this unexpected bond. 🫂</p>
+
+      <div class="gift-stage" role="status" aria-live="polite">
+        <span class="gift-sparkle gift-sparkle-left" aria-hidden="true">✧</span>
+        <span class="gift-sparkle gift-sparkle-right" aria-hidden="true">✦</span>
+        <div id="ghost-reveal" class="ghost-reveal">
+          <svg class="ghost-illustration" viewBox="0 0 160 170" role="img" aria-labelledby="ghost-title">
+            <title id="ghost-title">A cute little birthday ghost</title>
+            <path d="M25 146V72C25 40 49 16 80 16s55 24 55 56v74l-18-12-19 12-18-12-19 12-18-12z" fill="#c7b1df"/>
+            <path d="M31 143V72c0-28 21-49 49-49s49 21 49 49v70l-13-9-19 12-17-12-19 12-17-12z" fill="#fffdfd"/>
+            <ellipse cx="62" cy="79" rx="5" ry="7" fill="#554460"/>
+            <ellipse cx="98" cy="79" rx="5" ry="7" fill="#554460"/>
+            <path d="M72 96c5 7 11 7 16 0" fill="none" stroke="#d66f92" stroke-linecap="round" stroke-width="4"/>
+            <circle cx="49" cy="92" r="6" fill="#f3c4d2" opacity=".8"/>
+            <circle cx="111" cy="92" r="6" fill="#f3c4d2" opacity=".8"/>
+            <path d="M119 32c0-8 12-8 12 0 0 7-12 14-12 14s-12-7-12-14c0-8 12-8 12 0z" fill="#e889a9"/>
+          </svg>
+          <p class="ghost-message">Boo! Your next surprise is on its way…</p>
+        </div>
+        <div id="gift-age-stage" class="gift-age-stage" hidden>
+          <div id="gift" class="gift">
+            <div class="gift-box">
+              <span class="gift-age" aria-label="Age 20">20</span>
+            </div>
+            <div class="gift-lid">
+              <span class="gift-lid-ribbon" aria-hidden="true"></span>
+              <span class="gift-bow gift-bow-left" aria-hidden="true"></span>
+              <span class="gift-bow gift-bow-right" aria-hidden="true"></span>
+              <span class="gift-bow-center" aria-hidden="true"></span>
+            </div>
+            <div class="gift-shadow" aria-hidden="true"></div>
+          </div>
+          <p class="gift-age-caption">A little surprise for your 20th birthday.</p>
+        </div>
+      </div>
+
+      <button id="open-gift" class="open-button" type="button" aria-controls="memory-page" hidden>
+        <span>Open your gift</span>
+        <span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <p id="button-hint" class="button-hint" hidden>go on, it’s just for you <span aria-hidden="true">♡</span></p>
+    </section>
+
+    <section id="memory-page" class="memory-page" aria-labelledby="memory-title" hidden>
+      <p class="eyebrow"><span aria-hidden="true">✦</span> YOUR SPECIAL NUMBER <span aria-hidden="true">✦</span></p>
+      <h2 id="memory-title" class="memory-title" tabindex="-1">Happy 20th birthday, Akka!</h2>
+      <p class="memory-caption">A special little surprise, just for you.</p>
+      <div id="age-reveal" class="age-reveal-card" role="img" aria-label="20 years old" hidden>
+        <span class="age-reveal-number" aria-hidden="true">20</span>
+        <span class="age-reveal-label" aria-hidden="true">YEARS YOUNG</span>
+      </div>
+      <button id="continue-to-note" class="open-button" type="button" hidden>
+        <span>Read your birthday note</span>
+        <span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+    </section>
+
+    <section id="birthday-note-page" class="note-page" aria-labelledby="birthday-note-title" hidden>
+      <aside class="note-disclaimer" aria-label="Disclaimer">
+        <strong>⚠️ DISCLAIMER</strong>
+        <span>100% Personal Opinion. 100% Honest Review.</span>
+        <span>No hate, just my perspective. Don't misunderstand my words or take them personally.</span>
+      </aside>
+      <section id="birthday-note" class="birthday-note" aria-live="polite">
+        <span class="note-flower" aria-hidden="true">🌷</span>
+        <p class="note-label">A NOTE FOR U AKKA</p>
+        <h2 id="birthday-note-title" tabindex="-1">𝔥𝔞𝔭𝔭𝔦𝔢𝔰𝔱 𝔟𝔦𝔯𝔱𝔥 𝔡𝔞𝔶 ąҟҟą</h2>
+        <p class="note-message">An unexpected meeting turned into a bond of trust, endless conversations and unconditional support.</p>
+        <p class="note-signoff">From sharing little stories to personal feelings, this bond means more than words can explain. ❤️ ❤️🫂Near or far, you're always my people! <span aria-hidden="true">♡</span></p>
+        <p class="note-signoff">i hope that this journey continues and longlast forever </p>
+      </section>
+      <button id="go-to-question" class="open-button" type="button">
+        <span>One little question</span>
+        <span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <button id="back-to-memory" class="celebrate-button" type="button">Back to the photo</button>
+    </section>
+
+    <section id="question-page" class="question-page" aria-labelledby="question-title" hidden>
+      <p class="eyebrow"><span aria-hidden="true">✦</span> ONE LITTLE QUESTION <span aria-hidden="true">✦</span></p>
+      <h2 id="question-title" class="memory-title" tabindex="-1">One promise you would make to your Thambi?</h2>
+      <p class="memory-caption">Choose the promise that feels right to you.</p>
+      <form id="question-form" class="question-form">
+        <fieldset class="answer-options">
+          <legend>Choose one</legend>
+          <label class="answer-option">
+            <input type="radio" name="answer" value="I'll always support you" required>
+            <span>I'll always support you</span>
+          </label>
+          <label class="answer-option">
+            <input type="radio" name="answer" value="I'll never stop caring">
+            <span>I'll never stop caring</span>
+          </label>
+          <label class="answer-option">
+            <input type="radio" name="answer" value="You can always count on me">
+            <span>You can always count on me</span>
+          </label>
+          <label class="answer-option">
+            <input type="radio" name="answer" value="Our bond will never change">
+            <span>Our bond will never change</span>
+          </label>
+          <label class="answer-option">
+            <input type="radio" name="answer" value="All the above">
+            <span>All the above</span>
+          </label>
+        </fieldset>
+        <button class="open-button" type="submit">
+          <span>Choose your answer</span>
+          <span class="button-arrow" aria-hidden="true">♡</span>
+        </button>
+      </form>
+      <div id="answer-feedback" class="answer-feedback" aria-live="polite" tabindex="-1" hidden>
+        <p class="note-label">THANK YOU FOR SHARING</p>
+        <p id="submitted-answer" class="submitted-answer"></p>
+      </div>
+      <form id="personal-description-form" class="question-form personal-description-form" hidden>
+        <label for="personal-description">Write a few words about me, in your own way</label>
+        <textarea id="personal-description" name="description" maxlength="1000" placeholder="Write your description here…" required></textarea>
+        <button class="open-button" type="submit">
+          <span>Save my words</span>
+          <span class="button-arrow" aria-hidden="true">♡</span>
+        </button>
+      </form>
+      <div id="description-feedback" class="answer-feedback" aria-live="polite" tabindex="-1" hidden>
+        <p class="note-label">YOUR WORDS FOR ME</p>
+        <p id="submitted-description" class="submitted-answer"></p>
+      </div>
+      <button id="back-to-note" class="celebrate-button" type="button">Back to your note</button>
+    </section>
+
+    <section id="closing-page" class="closing-page" aria-labelledby="closing-title" hidden>
+      <span class="note-flower" aria-hidden="true">💌</span>
+      <p class="eyebrow"><span aria-hidden="true">✦</span> ONE LAST THOUGHT <span aria-hidden="true">✦</span></p>
+      <h2 id="closing-title" class="memory-title" tabindex="-1">A wish from your Thambi</h2>
+      <p class="closing-message">I just have one wish, Akka… Our bond should never end here. Even when you move on to your future and leave this college, I hope our connection stays just the same. No matter how far life takes us, let's never become strangers. I want this unexpected bond to remain special forever.</p>
+      <p class="closing-signoff">Forever your Thambi! ❤️✨</p>
+      <p id="feedback-send-status" class="closing-hint" role="status" aria-live="polite"></p>
+      <a id="open-whatsapp-feedback" class="open-button" href="#" target="_blank" rel="noopener noreferrer">
+        <span>Send feedback on WhatsApp</span>
+        <span class="button-arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <footer class="page-footer">
+      <span>made just for you, Akka <span aria-hidden="true">♡</span></span>
+    </footer>
+  </main>
+</body>
+</html>
